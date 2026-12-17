@@ -1,0 +1,65 @@
+{
+  "name": "calradia-grand-campaign",
+  "version": "1.0.0",
+  "private": true,
+  "main": "desktop/main.cjs",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs",
+    "desktop": "electron .",
+    "dist:win": "npm run build && electron-builder --win nsis",
+    "build": "node scripts/build.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "admin": "node scripts/admin.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/cinzel": "5.3.0",
+    "@fontsource-variable/source-sans-3": "5.3.1",
+    "@fontsource/spectral": "5.3.0",
+    "lucide-react": "0.468.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0"
+  },
+  "devDependencies": {
+    "electron": "45.8.1",
+    "electron-builder": "26.18.0",
+    "esbuild": "0.25.12",
+    "fflate": "0.8.2"
+  },
+  "build": {
+    "appId": "com.bannerlordfkk.calradia",
+    "productName": "Bannerlord FKK",
+    "asar": true,
+    "files": [
+      "desktop/**/*",
+      "dist/client/**/*",
+      "scripts/serve.mjs",
+      "server/**/*",
+      "db/atlas.json",
+      "drizzle/0000_campaign.sql"
+    ],
+    "directories": {
+      "output": "release"
+    },
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "artifactName": "${productName}-Setup-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "deleteAppDataOnUninstall": false
+    }
+  }
+}

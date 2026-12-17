@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 84" width="72" height="84" role="img" aria-label="Vlandiya arması">
+    <title>Vlandiya arması</title>
+    <defs>
+      <linearGradient id="field" x1="0" y1="0" x2=".9" y2="1" gradientUnits="objectBoundingBox">
+        <stop stop-color="#935b50"/><stop offset=".48" stop-color="#803f38"/><stop offset="1" stop-color="#4c2c2b"/>
+      </linearGradient>
+      <linearGradient id="gold" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox">
+        <stop stop-color="#ffedb8"/><stop offset=".42" stop-color="#e9cd85"/><stop offset="1" stop-color="#b88b45"/>
+      </linearGradient>
+      <linearGradient id="edge" x1="0" y1="0" x2=".85" y2="1" gradientUnits="objectBoundingBox">
+        <stop stop-color="#f2dc9b"/><stop offset=".34" stop-color="#a98045"/><stop offset=".65" stop-color="#e7c88b"/><stop offset="1" stop-color="#805b31"/>
+      </linearGradient>
+    </defs>
+    <path d="M4 4 Q19 8 36 2 Q53 8 68 4 L66 41 Q65 65 36 81 Q7 65 6 41Z" fill="url(#field)" stroke="#221c19" stroke-width="2.9"/>
+    <path d="M4 4 Q19 8 36 2 Q53 8 68 4 L66 41 Q65 65 36 81 Q7 65 6 41Z" fill="none" stroke="url(#edge)" stroke-width="1.65"/>
+    <path d="M7.1 7.6 Q22 10.5 36 5.2 Q50 10.5 64.9 7.6 L63 41 Q61.8 62.4 36 77.2 Q10.1 62.4 9 41Z" fill="none" stroke="#edd798" opacity=".33" stroke-width=".7"/>
+    <path d="M8 9 Q22 12 36 6 Q51 12 64 9 L64 14 Q49 15 36 10 Q24 14 9 13Z" opacity=".12" fill="#ffebbb"/>
+    <g transform="translate(9.2 14.2) scale(.84)" fill="url(#gold)"><path d="M26 20 L22 18 22 14 19 13 17 15 14 14 15 11 13 9 17 8 20 3 24 5 28 3 28 6 33 5 31 9 35 9 32 13 35 14 31 17 Q32 22 36 27 Q41 31 40 37 Q46 35 45 30 Q44 24 47 20 Q50 16 52 14 Q55 10 51 7 L48 9 47 6 44 8 44 5 Q47 0 52 3 Q59 5 57 12 Q57 16 52 20 Q46 25 49 30 Q51 38 41 41 Q40 45 43 48 L51 48 54 46 57 48 55 50 59 51 Q57 55 54 54 L43 56 Q40 56 37 53 L32 47 Q27 51 25 53 L21 54 21 57 17 58 16 55 12 57 13 53 11 53 15 49 20 50 Q25 45 26 40 Q23 37 24 33 L20 32 15 38 12 38 11 36 8 37 8 34 6 34 8 30 14 30 L17 25 22 23 18 22 13 24 9 22 7 23 5 20 7 18 4 17 8 15 10 18 16 17 22 17Z"/><path d="M18 12l3-.5 M26 9l-2 4 M29 13l-3 4 M28 17l-2 4 M30 23l-2 4" fill="none" stroke="#74402e" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M28 32 Q34 30 37 37 M33 37q-3 0-5 3 M35 47q-2-3-2-5" fill="none" stroke="#74402e" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 12 Q7 13 5 10 Q3 14 7 15 Q10 15 13 13Z"/></g>
+    <path d="m33.8 70.1 2.2-3.2 2.2 3.2-2.2 3.1z" fill="#d6b675" opacity=".75"/>
+    </svg>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>Calradia · Delege Alokasyonları</title>
+    <link rel="icon" href="/assets/brand.svg" />
+    <link rel="stylesheet" href="/style.css" />
+    <style>
+      body { min-height: 100vh; }
+      .allocation-shell { min-height: 100vh; display: grid; place-items: center; padding: 24px; }
+      .allocation-card { width:min(760px,100%); background:rgba(18,31,29,.96); border:1px solid #4a5242; box-shadow:0 24px 80px #050909; padding:28px; }
+      .allocation-card h1 { margin:0 0 8px; color:#e9dcbb; }
+      .allocation-card .back { display:inline-block; margin-bottom:18px; color:#d0b777; text-decoration:none; }
+      .allocation-login { max-width:420px; margin:0 auto; }
+      .allocation-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; margin-top:18px; }
+      .allocation-stat { border:1px solid #3e4a44; background:#172421; padding:18px; }
+      .allocation-stat span { display:block; color:#9da79d; margin-bottom:8px; }
+      .allocation-stat strong { color:#e5c993; font-size:24px; }
+      .allocation-cities { grid-column:1/-1; }
+      .allocation-troops { margin:8px 0 0; padding:0; list-style:none; display:grid; gap:7px; }
+      .allocation-troops li { display:flex; gap:10px; align-items:baseline; color:#d5d3c7; }
+      .allocation-troops li span { min-width:38px; color:#e5c993; font-weight:700; text-align:right; }
+      .allocation-actions { display:flex; justify-content:flex-end; margin-top:18px; }
+      .allocation-error { color:#dda6a1; }
+      .allocation-finance { margin-top:24px; padding-top:18px; border-top:1px solid #3e4a44; }
+      .allocation-finance h2,.allocation-finance h3 { color:#e9dcbb; }
+      .allocation-note { color:#c8b783; margin:0; }
+      .allocation-ledger { padding-left:20px; color:#d5d3c7; display:grid; gap:7px; }
+      @media(max-width:600px){ .allocation-grid{grid-template-columns:1fr}.allocation-cities{grid-column:auto}.allocation-card{padding:18px}.allocation-shell{padding:10px}}
+    </style>
+  </head>
+  <body>
+    <main class="allocation-shell">
+      <section class="allocation-card">
+        <a class="back" href="/">← Siyasi haritaya dön</a>
+        <h1>Delege Alokasyonları</h1>
+        <div id="login" class="allocation-login">
+          <form class="form" id="login-form">
+            <label>Alokasyon adı
+              <input name="name" required minLength="2" maxLength="60" autoComplete="username" />
+            </label>
+            <label>Şifre
+              <input name="password" type="password" required minLength="8" maxLength="200" autoComplete="current-password" />
+            </label>
+            <p id="error" class="allocation-error" role="alert"></p>
+            <button class="primary" type="submit">Alokasyonumu aç</button>
+          </form>
+        </div>
+        <div id="panel" hidden></div>
+      </section>
+    </main>
+    <script type="module" src="/delegeler.js"></script>
+  </body>
+</html>

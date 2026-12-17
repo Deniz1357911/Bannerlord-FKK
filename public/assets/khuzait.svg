@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 84" width="72" height="84" role="img" aria-label="Kuzait arması">
+    <title>Kuzait arması</title>
+    <defs>
+      <linearGradient id="field" x1="0" y1="0" x2=".9" y2="1" gradientUnits="objectBoundingBox">
+        <stop stop-color="#537e73"/><stop offset=".48" stop-color="#39685e"/><stop offset="1" stop-color="#254940"/>
+      </linearGradient>
+      <linearGradient id="gold" x1="0" y1="0" x2=".8" y2="1" gradientUnits="objectBoundingBox">
+        <stop stop-color="#ffedb8"/><stop offset=".42" stop-color="#e9cd85"/><stop offset="1" stop-color="#b88b45"/>
+      </linearGradient>
+      <linearGradient id="edge" x1="0" y1="0" x2=".85" y2="1" gradientUnits="objectBoundingBox">
+        <stop stop-color="#f2dc9b"/><stop offset=".34" stop-color="#a98045"/><stop offset=".65" stop-color="#e7c88b"/><stop offset="1" stop-color="#805b31"/>
+      </linearGradient>
+    </defs>
+    <path d="M4 4 Q19 8 36 2 Q53 8 68 4 L66 41 Q65 65 36 81 Q7 65 6 41Z" fill="url(#field)" stroke="#221c19" stroke-width="2.9"/>
+    <path d="M4 4 Q19 8 36 2 Q53 8 68 4 L66 41 Q65 65 36 81 Q7 65 6 41Z" fill="none" stroke="url(#edge)" stroke-width="1.65"/>
+    <path d="M7.1 7.6 Q22 10.5 36 5.2 Q50 10.5 64.9 7.6 L63 41 Q61.8 62.4 36 77.2 Q10.1 62.4 9 41Z" fill="none" stroke="#edd798" opacity=".33" stroke-width=".7"/>
+    <path d="M8 9 Q22 12 36 6 Q51 12 64 9 L64 14 Q49 15 36 10 Q24 14 9 13Z" opacity=".12" fill="#ffebbb"/>
+    <g transform="translate(9.2 14.2) scale(.84)" fill="url(#gold)"><path d="M14 54 Q14 49 18 43 L12 46 Q14 40 20 35 L13 38 Q14 32 22 27 L14 29 Q18 22 26 19 L20 18 Q23 13 31 12 L28 10 Q32 8 36 10 L35 2 Q40 5 41 10 L46 5 46 12 Q48 13 49 17 L52 20 52 24 57 30 Q60 33 56 37 L52 39 48 36 L43 35 40 31 Q35 34 35 40 Q35 44 41 47 L37 48 42 52 38 52 43 58 Q34 55 29 52 L32 57 23 52 23 57 19 53 15 58Z"/><path d="M39 14q-8 3-10 7 M36 17Q27 22 24 29 M31 25q-6 6-7 12" fill="none" stroke="#415b47" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M46 19l2 2 M43 26q2 5 7 5 M53 32l1 1 M39 30q-7 4-7 11" fill="none" stroke="#415b47" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 52 Q16 56 12 58 Q15 60 20 58Z"/></g>
+    <path d="m33.8 70.1 2.2-3.2 2.2 3.2-2.2 3.1z" fill="#d6b675" opacity=".75"/>
+    </svg>

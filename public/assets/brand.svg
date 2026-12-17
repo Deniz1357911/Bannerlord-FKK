@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72" role="img" aria-label="Calradia kampanya mührü">
+<title>Calradia kampanya mührü</title>
+<defs><linearGradient id="metal" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#ffedbe"/><stop offset=".58" stop-color="#d8b577"/><stop offset="1" stop-color="#a27940"/></linearGradient></defs>
+<g fill="none" stroke="url(#metal)" stroke-linecap="round">
+ <circle cx="36" cy="36" r="24.1" stroke-width="1.35"/>
+ <circle cx="36" cy="36" r="21.4" stroke-width=".72" stroke-dasharray=".9 3.1"/>
+ <path d="M25.1 9.4 Q15.3 13.5 10.8 22.4 M46.9 9.4 Q56.7 13.5 61.2 22.4 M10.7 49.6 Q15.4 58.9 25.2 62.9 M61.3 49.6 Q56.7 58.9 46.8 62.9" stroke-width="1"/>
+</g>
+<g fill="url(#metal)">
+ <path d="M36 1 42.1 28.5 66.9 36 42.1 41.7 36 70.9 29.9 41.7 5.1 36 29.9 29Z"/>
+ <path d="m16.9 17.1 12.1 7.6-3.2 3.5z M55.1 17.1 43 24.7l3.1 3.5z M55.1 54.9 43 47.3l3.1-3.5z M16.9 54.9 29 47.3l-3.2-3.5z"/>
+</g>
+<path d="m36 6 0 29.9 4.6-6.4z M61 36H36.8l5.2 3.8z M36 65V37l-4.3 4.5z M10.7 36h24.6l-5.4-4.8z" fill="#725934"/>
+<path d="m36 24.5 8.1 11.6L36 47.4l-8.1-11.3Z" fill="#25332e" stroke="#e8ce90" stroke-width="1.05"/>
+<path d="M30.8 37.2v-4.5h2v1.7h2.1v-2.9h2.2v2.9h2.1v-1.7h2v4.5l-1.6 1v2h-7.1v-2z" fill="url(#metal)"/>
+<circle cx="36" cy="36.6" r=".85" fill="#5d5137"/>
+</svg>
